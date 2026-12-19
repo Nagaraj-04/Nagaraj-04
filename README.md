@@ -23,8 +23,6 @@ Software engineer from Bengaluru, India. I build full-stack web apps and I'm cur
 | [Weather Dashboard](https://github.com/Nagaraj-04/weather-dashboard) | Live weather app |
 | [Portfolio](https://nagarajportfoliothree.vercel.app) | My personal portfolio site |
 
-## GitHub stats
-![Nagaraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nagaraj-04&show_icons=true)
 
 ## Connect with me
 - [LinkedIn](https://www.linkedin.com/in/nagaraj-m-396bb3304/)
